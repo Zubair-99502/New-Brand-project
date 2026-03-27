@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -25,24 +26,26 @@ const Navbar = () => {
 
   return (
     <>
-      {/* Navigation Bar */}
-      <nav id="navbar" className="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-500">
+      <nav id="navbar" className="fixed top-8 left-0 right-0 z-50 bg-transparent transition-all duration-500">
         <div className="container mx-auto px-6">
           <div className="flex items-center justify-between h-18">
             {/* Logo */}
-            <a href="./index.html" className="flex items-center space-x-2">
-              <i className="fas fa-solar-panel text-3xl text-green-400"></i>
-              <span className="text-2xl font-bold text-white">Maxis Solar Energy</span>
-            </a>
+            <Link to="/" className="flex items-center space-x-2">
+              <img src="/image logo.jpeg.jpeg" alt="Maxis Energy" className="h-10 w-auto" />
+            </Link>
             
             {/* Desktop Menu Items - Centered */}
             <div className="hidden md:flex items-center space-x-6 text-xl font-bold absolute left-1/2 transform -translate-x-1/2">
-              <a href="/#home" target="_blank" rel="noopener noreferrer" className="nav-link text-white hover:text-green-400 transition-all duration-300 relative group">
+              <Link to="/" className="nav-link text-white hover:text-green-400 transition-all duration-300 relative group">
                 Home
                 <span className="absolute bottom-0 left-0 w-0 h-1 bg-green-400 transition-all duration-300 group-hover:w-full"></span>
-              </a>
+              </Link>
               
-              <a href="/#about" target="_blank" rel="noopener noreferrer" className="nav-link text-white hover:text-green-400 transition-all duration-300 relative group">
+              {/* <Link to="/about" className="nav-link text-white hover:text-green-400 transition-all duration-300 relative group">
+                About Us
+                <span className="absolute bottom-0 left-0 w-0 h-1 bg-green-400 transition-all duration-300 group-hover:w-full"></span>
+              </Link> */}
+              <a href="/#services" target="_blank" rel="noopener noreferrer" className="nav-link text-white hover:text-green-400 transition-all duration-300 relative group">
                 About Us
                 <span className="absolute bottom-0 left-0 w-0 h-1 bg-green-400 transition-all duration-300 group-hover:w-full"></span>
               </a>
@@ -94,8 +97,8 @@ const Navbar = () => {
             <i className="fas fa-times text-2xl"></i>
           </button>
           <div className="flex flex-col space-y-4">
-            <a href="/#home" target="_blank" rel="noopener noreferrer" className="text-white/90 hover:text-green-400 py-2 transition-all duration-300" onClick={(e) => handleSmoothScroll(e, '#home')}>Home</a>
-            <a href="/#about" target="_blank" rel="noopener noreferrer" className="text-white/90 hover:text-green-400 py-2 transition-all duration-300" onClick={(e) => handleSmoothScroll(e, '#about')}>About Us</a>
+            <Link to="/" className="text-white/90 hover:text-green-400 py-2 transition-all duration-300">Home</Link>
+            <Link to="/about" className="text-white/90 hover:text-green-400 py-2 transition-all duration-300">About Us</Link>
             <a href="/#services" target="_blank" rel="noopener noreferrer" className="text-white/90 hover:text-green-400 py-2 transition-all duration-300" onClick={(e) => handleSmoothScroll(e, '#services')}>Services</a>
             <a href="/#contact" target="_blank" rel="noopener noreferrer" className="text-white/90 hover:text-green-400 py-2 transition-all duration-300" onClick={(e) => handleSmoothScroll(e, '#contact')}>Contact Us</a>
             <a href="/#projects" target="_blank" rel="noopener noreferrer" className="text-white/90 hover:text-green-400 py-2 transition-all duration-300" onClick={(e) => handleSmoothScroll(e, '#projects')}>Our Projects</a>

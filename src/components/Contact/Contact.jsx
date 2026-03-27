@@ -39,16 +39,22 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="bg-white py-16 flex justify-center">
-      <div className="w-full max-w-2xl bg-white rounded-2xl shadow-lg p-8">
-        <h2 className="text-2xl md:text-3xl font-bold text-yellow-500 text-center mb-2">
-          Get Your Free Quote
-        </h2>
-        <p className="text-center text-gray-600 mb-6 text-sm md:text-base">
-          Fill out the form and our solar experts will contact you within 24 hours.
-        </p>
+   <section id="contact" className="bg-white py-0 px-0 flex justify-star">
+      
+{/* <div className="w-full max-w-2xl bg-white rounded-2xl shadow-lg p-6 md:p-8 ml-28"> */}
+<div className="w-full max-w-2xl bg-white rounded-2xl shadow-lg px-6 py-20 md:px-8 md:py-24 ml-48">
+{/* <div className="w-full max-w-2xl bg-white rounded-2xl shadow-lg px-6 py-8 md:px-8 md:py-10 mx-auto"> */}
+        <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-yellow-500 text-center mb-2">
+  Get Your Free Quote
+</h2>
 
-        <form className="grid md:grid-cols-2 gap-4" onSubmit={handleSubmit}>
+<p className="text-base md:text-lg lg:text-xl text-center text-gray-600 mb-6">
+  Fill out the form and our solar experts will contact you within 24 hours.
+</p>
+
+
+        <form className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5" onSubmit={handleSubmit}>
+
           <div>
             <label className="text-black font-medium text-sm">First Name</label>
             <input
@@ -56,8 +62,7 @@ const Contact = () => {
               name="firstName"
               value={formData.firstName}
               onChange={handleChange}
-              className="w-full mt-1 p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
-              placeholder=""
+              className="w-full mt-1 p-3 md:p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
             />
           </div>
 
@@ -68,8 +73,7 @@ const Contact = () => {
               name="lastName"
               value={formData.lastName}
               onChange={handleChange}
-              className="w-full mt-1 p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
-              placeholder=""
+              className="w-full mt-1 p-3 md:p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
             />
           </div>
 
@@ -80,8 +84,7 @@ const Contact = () => {
               name="email"
               value={formData.email}
               onChange={handleChange}
-              className="w-full mt-1 p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
-              placeholder=""
+              className="w-full mt-1 p-3 md:p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
             />
           </div>
 
@@ -92,8 +95,7 @@ const Contact = () => {
               name="phone"
               value={formData.phone}
               onChange={handleChange}
-              className="w-full mt-1 p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
-              placeholder=""
+              className="w-full mt-1 p-3 md:p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
             />
           </div>
 
@@ -103,7 +105,7 @@ const Contact = () => {
               name="system"
               value={formData.system}
               onChange={handleChange}
-              className="w-full mt-1 p-2.5 rounded-lg border border-gray-300 bg-white text-black focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm"
+              className="w-full mt-1 p-3 md:p-2.5 rounded-lg border border-gray-300 bg-white text-black focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm"
             >
               <option value="">Select System</option>
               <option value="residential">Residential</option>
@@ -119,17 +121,18 @@ const Contact = () => {
               name="message"
               value={formData.message}
               onChange={handleChange}
-              className="w-full mt-1 p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
+              className="w-full mt-1 p-3 md:p-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-yellow-400 outline-none shadow-sm text-sm text-black"
               placeholder="Write your message here..."
             ></textarea>
           </div>
 
           <button
             type="submit"
-            className="md:col-span-2 bg-yellow-500 text-white py-2.5 rounded-lg font-semibold hover:bg-yellow-600 transition-all shadow-md hover:shadow-lg text-sm"
+            className="w-full md:col-span-2 bg-yellow-500 text-white py-3 md:py-2.5 rounded-lg font-semibold hover:bg-yellow-600 transition-all shadow-md hover:shadow-lg text-sm"
           >
             Get Free Quote
           </button>
+
         </form>
       </div>
     </section>
